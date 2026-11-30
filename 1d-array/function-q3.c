@@ -1,10 +1,11 @@
 #include <stdio.h>
 int calc_sum(int a[],int n)
 {
-    int larg = 0;
+    int larg = a[0];
     for(int j = 0;j<n;j++)
     {
-        if(a[j] > larg);
+        if(a[j] > larg)
+        // do not initialize to 0. What if all numbers are negative, then large will remain 0 !!
         {
             larg = a[j];
         }
