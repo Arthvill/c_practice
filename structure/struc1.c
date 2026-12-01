@@ -21,7 +21,7 @@ int main()
     scanf("%d",&s1.roll);
     printf("Enter student marks : ");
     scanf("%d",&s1.marks);
-    percen = marks / 100.0 * 100;
+    s1.percen = s1.marks / 100.0 * 100;
     printf("the marks(%d) of student(%s) with roll no(%d) in percentage is = %.2f",s1.marks,s1.name,s1.roll,s1.percen);
     // do not use marks,name,roll,percen as these variables are undeclared, they are struct members and
     // must only be used using s1.marks. They are not standalone variables!
