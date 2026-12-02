@@ -1,3 +1,4 @@
+// struct is not a datatype. it means telling that now we will define our own datatype!
 #include <stdio.h>
 /* declare structure outside main function so that this blueprint or structure is
 available for other functions aswell
